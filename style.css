@@ -81,3 +81,10 @@ h3{
 .links a:hover{
     opacity:0.6;
 }
+/* スマホ用の設定（画面の横幅が600px以下のとき） */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 45px;      /* 文字の大きさを半分にする */
+        letter-spacing: 8px;  /* 文字の間隔も少し狭くする */
+    }
+}
